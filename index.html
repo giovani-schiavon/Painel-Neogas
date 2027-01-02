@@ -152,8 +152,8 @@ h1 .rs{color:var(--azul-br);}
 <div class="wrap">
 
   <div style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text2);background:rgba(77,122,255,.08);border:1px solid var(--border);border-radius:8px;padding:8px 16px;margin-bottom:18px;display:inline-block;">
-    🕐 Última Atualização — <span style="color:var(--branco);">02/01/2027 · 08h30</span>
-    <br><span style="font-size:9.5px;font-style:italic;font-weight:400;color:var(--muted);letter-spacing:.06em;">Próxima atualização prevista: 09h30</span>
+    🕐 Última Atualização — <span style="color:var(--branco);">02/01/2027 · 12h00</span>
+    <br><span style="font-size:9.5px;font-style:italic;font-weight:400;color:var(--muted);letter-spacing:.06em;">Próxima atualização prevista: 13h00</span>
   </div>
 
   <div class="header">
@@ -167,82 +167,83 @@ h1 .rs{color:var(--azul-br);}
       <div class="pills">
         <span class="pill pill-azul">5 cavalos</span>
         <span class="pill pill-amarelo">2 em rota</span>
-        <span class="pill pill-amarelo">3 no cliente</span>
+        <span class="pill pill-amarelo">1 no Valentina</span>
+        <span class="pill pill-roxo">2 programados</span>
       </div>
       
     </div>
   </div>
 
-  <div class="sec-label"><span class="ico">▦</span>Status dos Cavalos <span class="stamp">02/01 · 08h30</span></div>
+  <div class="sec-label"><span class="ico">▦</span>Status dos Cavalos <span class="stamp">02/01 · 12h00</span></div>
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       <div class="grid">
 
     <div class="card">
       <div class="card-head"><div class="head-id"><span class="frota">Frota 15242</span><span class="placa">UEG4D20</span></div><span class="comb-badge gnv">GNV</span></div>
       <div class="card-body">
-        <div class="status s-vazio"><span class="pulse"></span>Deslocamento → Aterro ML</div>
+        <div class="status s-programado"><span class="pulse"></span>Programado, doc enviada</div>
         <div class="info-rows">
-          <div class="irow"><span class="lbl">Carreta</span><span class="v mono" style="display:flex;align-items:center;gap:2px;">RIP8E80 (vazia)</span></div>
-          <div class="irow"><span class="lbl">Rota</span><div class="rota"><span class="rp rp-o">Aterro SL</span><span class="rp-arr">→</span><span class="rp rp-d">Aterro ML</span></div></div>
+          <div class="irow"><span class="lbl">Carreta</span><span class="v mono" style="display:flex;align-items:center;gap:2px;">UBI9F91 (cheia)</span></div>
+          <div class="irow"><span class="lbl">Rota</span><div class="rota"><span class="rp rp-o">Aterro ML</span><span class="rp-arr">→</span><span class="rp rp-d">Braskem</span><span class="rp-arr">(Valentina)</span></div></div>
           <div class="irow mot-row"><span class="lbl">Motorista</span><span class="v mot">Paulo Rogério</span><span class="turno-chip">06h→18h</span></div>
-          <div class="irow"><span class="lbl">Previsão</span><span class="v prev">11h15</span></div>
+          <div class="irow"><span class="lbl">Previsão</span><span class="v prev none">—</span></div>
         </div>
-        
+        <div class="obs">Retorno: só o cavalo pro SL</div>
       </div>
     </div>
 
     <div class="card">
       <div class="card-head"><div class="head-id"><span class="frota">Frota 15222</span><span class="placa">UDN5E00</span></div><span class="comb-badge gnv">GNV</span></div>
       <div class="card-body">
-        <div class="status s-cliente"><span class="pulse"></span>No cliente Braskem</div>
+        <div class="status s-programado"><span class="pulse"></span>Programado, doc enviada</div>
         <div class="info-rows">
-          <div class="irow"><span class="lbl">Carreta</span><span class="v mono" style="display:flex;align-items:center;gap:2px;">JDD4E64 (cheia)</span></div>
-          <div class="irow"><span class="lbl">Rota</span><div class="rota"><span class="rp rp-o">Valentina</span><span class="rp-arr">→</span><span class="rp rp-d">Braskem</span></div></div>
+          <div class="irow"><span class="lbl">Carreta</span><span class="v mono" style="display:flex;align-items:center;gap:2px;">JCX8A44 (cheia)</span></div>
+          <div class="irow"><span class="lbl">Rota</span><div class="rota"><span class="rp rp-o">Aterro ML</span><span class="rp-arr">→</span><span class="rp rp-d">Braskem</span></div></div>
           <div class="irow mot-row"><span class="lbl">Motorista</span><span class="v mot">Leandro de Carvalho</span><span class="turno-chip">05h→17h</span></div>
           <div class="irow"><span class="lbl">Previsão</span><span class="v prev none">—</span></div>
         </div>
-        <div class="obs">Retorno: JDD4E67 pro ML</div>
+        <div class="obs">Retorno: JCM2E71 (vazia às 15h/15h30)</div>
       </div>
     </div>
 
     <div class="card">
       <div class="card-head"><div class="head-id"><span class="frota">Frota 15252</span><span class="placa">UFF3B79</span></div><span class="comb-badge gnv">GNV</span></div>
       <div class="card-body">
-        <div class="status s-cliente"><span class="pulse"></span>Deslocamento → Valentina</div>
+        <div class="status s-parado"><span class="pulse"></span>No Valentina, segue pra Braskem depois da refeição</div>
         <div class="info-rows">
           <div class="irow"><span class="lbl">Carreta</span><span class="v mono" style="display:flex;align-items:center;gap:2px;">UBQ0G78 (cheia)</span></div>
           <div class="irow"><span class="lbl">Rota</span><div class="rota"><span class="rp rp-o">Aterro ML</span><span class="rp-arr">→</span><span class="rp rp-d">Braskem</span></div></div>
           <div class="irow mot-row"><span class="lbl">Motorista</span><span class="v mot">Leonardo de Souza</span><span class="turno-chip">05h→17h</span></div>
-          <div class="irow"><span class="lbl">Previsão</span><span class="v prev">10h40</span></div>
+          <div class="irow"><span class="lbl">Previsão</span><span class="v prev">Refeição 11h às 12h</span></div>
         </div>
-        <div class="obs">Retorno: JDD4E70</div>
+        <div class="obs">Retorno: JDD4E70 (vazia às 13h/13h30)</div>
       </div>
     </div>
 
     <div class="card">
       <div class="card-head"><div class="head-id"><span class="frota">Frota 15212</span><span class="placa">QSS4F19</span></div><span class="comb-badge gnv">GNV</span></div>
       <div class="card-body">
-        <div class="status s-cliente"><span class="pulse"></span>No cliente Braskem</div>
+        <div class="status s-vazio"><span class="pulse"></span>Deslocamento → Aterro ML</div>
         <div class="info-rows">
-          <div class="irow"><span class="lbl">Carreta</span><span class="v mono" style="display:flex;align-items:center;gap:2px;">JDD4E70 (cheia)</span></div>
-          <div class="irow"><span class="lbl">Rota</span><div class="rota"><span class="rp rp-o">Valentina</span><span class="rp-arr">→</span><span class="rp rp-d">Braskem</span></div></div>
+          <div class="irow"><span class="lbl">Carreta</span><span class="v mono" style="display:flex;align-items:center;gap:2px;">Só cavalo</span></div>
+          <div class="irow"><span class="lbl">Rota</span><div class="rota"><span class="rp rp-o">Valentina</span><span class="rp-arr">→</span><span class="rp rp-d">Aterro ML</span></div></div>
           <div class="irow mot-row"><span class="lbl">Motorista</span><span class="v mot">Samuel Rocha</span><span class="turno-chip">07h→19h</span></div>
-          <div class="irow"><span class="lbl">Previsão</span><span class="v prev none">—</span></div>
+          <div class="irow"><span class="lbl">Previsão</span><span class="v prev">13h00</span></div>
         </div>
-        <div class="obs">Retorno: UBJ8I65 pro Valentina (bolsa furada)</div>
+        <div class="obs">Próxima: JCN3A83 Braskem</div>
       </div>
     </div>
 
     <div class="card">
       <div class="card-head"><div class="head-id"><span class="frota">Frota 11442</span><span class="placa">BYJ0H82</span></div><span class="comb-badge diesel">DIESEL</span></div>
       <div class="card-body">
-        <div class="status s-cliente"><span class="pulse"></span>No cliente Braskem</div>
+        <div class="status s-vazio"><span class="pulse"></span>Deslocamento → Aterro ML</div>
         <div class="info-rows">
-          <div class="irow"><span class="lbl">Carreta</span><span class="v mono" style="display:flex;align-items:center;gap:2px;">JCM2E71 (cheia)</span></div>
-          <div class="irow"><span class="lbl">Rota</span><div class="rota"><span class="rp rp-o">Valentina</span><span class="rp-arr">→</span><span class="rp rp-d">Braskem</span></div></div>
+          <div class="irow"><span class="lbl">Carreta</span><span class="v mono" style="display:flex;align-items:center;gap:2px;">JDD4E64 (vazia)</span></div>
+          <div class="irow"><span class="lbl">Rota</span><div class="rota"><span class="rp rp-o">Braskem</span><span class="rp-arr">→</span><span class="rp rp-d">Aterro ML</span></div></div>
           <div class="irow mot-row"><span class="lbl">Motorista</span><span class="v mot">Dalvan Melo Faguagua</span><span class="turno-chip">07h→19h</span></div>
-          <div class="irow"><span class="lbl">Previsão</span><span class="v prev none">—</span></div>
+          <div class="irow"><span class="lbl">Previsão</span><span class="v prev">15h00 (refeição 11h45 às 12h45 no Valentina)</span></div>
         </div>
-        <div class="obs">Retorno: JDD4E64 pro ML</div>
+        <div class="obs">Próxima: sem programação ainda</div>
       </div>
     </div>
   </div>
@@ -255,8 +256,8 @@ h1 .rs{color:var(--azul-br);}
         <div style="font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--verde);font-weight:600;">Cheias · 03</div>
         <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px;"><span class="chip chip-cheia">IPK0670 (TAZAY)</span><span class="chip chip-cheia">TBV8H65 (Braskem · manutenção)</span><span class="chip chip-cheia">UBI9F93 (Braskem)</span></div>
         <div style="height:.5px;background:var(--line);"></div>
-        <div style="font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--amarelo);font-weight:600;">Vazias · 01</div>
-        <div style="display:flex;flex-wrap:wrap;gap:6px;"><span class="chip chip-vazia">TAQ5D95 (manutenção)</span></div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--amarelo);font-weight:600;">Vazias · 02</div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;"><span class="chip chip-vazia">TAQ5D95 (manutenção)</span><span class="chip chip-vazia">UBJ8I65 (manutenção)</span></div>
       </div>
     </div>
     <div class="ccard">
@@ -283,7 +284,7 @@ h1 .rs{color:var(--azul-br);}
     </div>
     <div class="ccard">
       <div class="ccard-head" style="background:linear-gradient(180deg,rgba(30,200,120,.08),transparent);"><span class="ci">🏭</span><span class="ccard-title" style="color:var(--verde);">Braskem</span><span class="ccard-count" style="color:var(--verde);">02</span></div>
-      <div class="chips"><span class="chip chip-cheia">JDD4E67</span><span class="chip chip-cheia">UBJ8I65 (manutenção)</span></div>
+      <div class="chips"><span class="chip chip-cheia">JDD4E70 (vazia 13h/13h30)</span><span class="chip chip-cheia">JCM2E71 (vazia 15h/15h30)</span></div>
     </div>
   </div>
 
@@ -291,8 +292,8 @@ h1 .rs{color:var(--azul-br);}
     <div class="ccard-head" style="background:linear-gradient(180deg,rgba(255,154,77,.1),transparent);"><span class="ci">⚠</span><span class="ccard-title" style="color:var(--laranja);">Observações especiais</span></div>
     <div style="padding:12px 15px;font-size:12px;line-height:1.6;display:flex;flex-direction:column;gap:6px;">
       <div><b>TBV8H65:</b> problema na manivela. Pra levantar e baixar os pés tem que usar a barra que liga um pé ao outro. Está carregada no Valentina. A TR Sinos só abre em 04/01.</div>
-      <div><b>TAQ5D95:</b> estourou a bolsa de ar do último eixo, lado esquerdo. Está vazia no Valentina. A TR Sinos só abre em 04/01.</div>
-      <div><b>UBJ8I65:</b> bolsa de ar do último eixo, lado direito, furada. Está no cliente Braskem.</div>
+      <div><b>TAQ5D95:</b> bolsa do último eixo, lado esquerdo, estourada. Está vazia no Valentina. A TR Sinos só abre em 04/01.</div>
+      <div><b>UBJ8I65:</b> bolsa do último eixo, lado direito, furada. Está vazia no Valentina. A TR Sinos só abre em 04/01.</div>
     </div>
   </div>
   <!--/OBS-->
